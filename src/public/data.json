@@ -32,8 +32,9 @@
         "Design and Develop Dashboards and Landing Pages",
         "Maintain and Deploy admin portals",
         "Integrate with AI",
+        "Create and maintain AI Agents",
         "Integrate with REST APIs",
-        "Integrate with Cashflows payment portals"
+        "Integrate with 3rd Party Payment systems"
       ],
       "technologies": [
         "REST",
@@ -76,10 +77,10 @@
       },
       "responsibilities": [
         "Design and Develop Slot, Scratch and Crash Games",
-        "Design and Develop Corporate Website and CMS",
-        "Work closely with the design and QA team to ensure that the games are according to spec",
+        "Design and Develop Corporate Website and Custom CMS",
+        "Work closely with the Design and QA Teams to ensure that the games are according to spec",
         "Develop and maintain unit tests",
-        "Automated deployments, builds, testing",
+        "Automated deployments, builds and testing",
         "Build custom in house tools to facilitate with development of our games",
         "Maintenance and development of the corporate website"
       ],
