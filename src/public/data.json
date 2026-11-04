@@ -14,9 +14,10 @@
       "organization": {
         "name": "Janus AI",
         "url": "https://janusai.io/",
-        "logo": "/logo_janusai.png"
+        "logo": "/logo_janusai.png",
+        "trading_name": "Janus AI"
       },
-      "position": "Senior Frontend Developer",
+      "position": "Software Engineer",
       "location": {
         "city": "Douglas",
         "country": "Isle of Man",
@@ -58,9 +59,10 @@
       "organization": {
         "name": "UROC Studios",
         "url": "https://uroc.com",
-        "logo": "/logo_uroc_studios.jpeg"
+        "logo": "/logo_uroc_studios.jpeg",
+        "trading_name": "The Bug Net Limited"
       },
-      "position": "Senior Full Stack Developer",
+      "position": "Senior Frontend Developer",
       "location": {
         "city": "Douglas",
         "country": "Isle of Man",
@@ -74,7 +76,7 @@
       },
       "responsibilities": [
         "Design and Develop Slot, Scratch and Crash Games",
-        "Maintain and Deploy our various games",
+        "Design and Develop Corporate Website and CMS",
         "Work closely with the design and QA team to ensure that the games are according to spec",
         "Develop and maintain unit tests",
         "Automated deployments, builds, testing",
@@ -104,11 +106,12 @@
       }
     },
     {
-      "position": "Senior Full Stack Developer",
+      "position": "Application Developer",
       "organization": {
         "name": "Microgaming",
         "url": "https://www.microgaming.co.uk",
-        "logo": "/logo_microgaming.png"
+        "logo": "/logo_microgaming.png",
+        "trading_name": "Apricot Investments Limited"
       },
       "location": {
         "city": "Douglas",
@@ -149,7 +152,7 @@
       ]
     },
     {
-      "position": "Senior Full Stack Developer",
+      "position": "Frontend Developer",
       "organization": {
         "name": "Rank Interactive",
         "url": "https://www.rank.com",
@@ -168,7 +171,9 @@
         "Responsible for capturing Player Card Details and integrating with payment systems such as VISA, PayPal and Barclays.",
         "Our cashier systems also handle promoting bonuses and promotions to the player which they could redeem through the app",
         "Our cashier app is built to withstand large amounts of traffic whilst implementing UI and UX best practices. On any given day, it handles approximately 80,000 transactions",
-        "Maintaining unit tests coupled with continuous integration pipelines"
+        "Maintaining unit tests coupled with continuous integration pipelines",
+        "Although this was predominantly a frontend role, responsibilities included ensuring our infrastructure and APIs were scalable and secure.",
+        "Development and maintenance of the PHP cash payments services"
       ],
       "technologies": [
         ".NET",
@@ -237,29 +242,109 @@
         "country": "South Africa"
       },
       "period": {
-        "start": "Mar 2015",
+        "start": "Jun 2017",
         "end": "Dec 2018"
       },
       "responsibilities": [
-        "Develop and Maintain existing .Net MVC websites for the various media brands under the Media24 umbrella",
-        "Design and Develop WordPress Sites to promote the various media brands under the Media24 umbrella",
-        "Develop bespoke Themes and Plugins",
-        "Collaborate with Designers to bring their ideas to fruition",
-        "Mentoring Juniors and upskilling team members",
-        "Evaluate and provide solutions to security concerns",
-        "Manage the infrastructure and deployment of over 20 brands"
+        "After proving myself as a solid and reliable WordPress developer, I had been given the role of senior developer which encompassed more of the same with additional mentorship, leadership and greater responsibility of the sites in which his team had developed.",
+        "This role not only expected that a developer had an expert understanding of WordPress but it also required Leadership and Direction.",
+        "Examining new ways to engage clients, upskilling team members, hosting tech talks."
       ],
       "technologies": [
-        ".NET",
-        "API Design",
         "WordPress",
+        "API Design",
         "React",
+        "CSS",
+        "SASS",
+        "React",
+        "Vue.js",
         "Typescript",
         "Javascript",
         "CI/CD",
         "Docker",
         "MySQL",
-        "SEO"
+        "Git",
+        "BitBucket",
+        "SEO",
+        "Scrum",
+        "Agile"
+      ]
+    },
+    {
+      "position": "WordPress Developer",
+      "organization": {
+        "name": "Media24",
+        "url": "https://www.media24.com",
+        "logo": "/logo_media24.png"
+      },
+      "location": {
+        "city": "Cape Town",
+        "country": "South Africa"
+      },
+      "period": {
+        "start": "Feb 2016",
+        "end": "May 2017"
+      },
+      "responsibilities": [
+        "Design and Develop WordPress Sites to promote the various media brands under the Media24 umbrella",
+        "Develop bespoke Themes and Plugins",
+        "Collaborate with Designers to bring their ideas to fruition",
+        "Mentoring Juniors and upskilling team members",
+        "Evaluate and provide solutions to security concerns",
+        "Manage the infrastructure and deployment of over 20 brands",
+        "Having become a proven frontend developer, I pursued my career in PHP; tasked with updating, maintaining and creating new WordPress sites for the various brands within Media24",
+        "This role required frontend feature updates and bug fixes to existing web mediums under the media24 umbrella."
+      ],
+      "technologies": [
+        "WordPress",
+        "API Design",
+        "React",
+        "CSS",
+        "SASS",
+        "React",
+        "Vue.js",
+        "Typescript",
+        "Javascript",
+        "CI/CD",
+        "Docker",
+        "MySQL",
+        "Git",
+        "BitBucket",
+        "SEO",
+        "Scrum",
+        "Agile"
+      ]
+    },
+    {
+      "position": "Junior Frontend Developer",
+      "organization": {
+        "name": "Media24",
+        "url": "https://www.media24.com",
+        "logo": "/logo_media24.png"
+      },
+      "location": {
+        "city": "Cape Town",
+        "country": "South Africa"
+      },
+      "period": {
+        "start": "Mar 2015",
+        "end": "Feb 2016"
+      },
+      "responsibilities": [
+        "Develop and Maintain existing .NET MVC websites for the various media brands under the Media24 umbrella",
+        "Collaborate with Designers to bring their ideas to fruition",
+        "This role required frontend feature updates and bug fixes to existing web mediums under the media24 umbrella."
+      ],
+      "technologies": [
+        ".NET",
+        "Javascript",
+        "CSS",
+        "SASS",
+        "CI/CD",
+        "Git",
+        "SEO",
+        "Scrum",
+        "Agile Development"
       ]
     },
     {
@@ -279,7 +364,8 @@
       },
       "responsibilities": [
         "Maintenance and support for Supply Chain Management Companies and Media Houses.",
-        "This role required a basic knowledge of PHP, Frontend (CSS and JavaScript) and competency with external APIs."
+        "Design and Development of ERP Products",
+        "Customer Support"
       ],
       "technologies": [
         "PHP",
