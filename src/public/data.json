@@ -14,7 +14,7 @@
       "organization": {
         "name": "Janus AI",
         "url": "https://janusai.io/",
-        "logo": "https://janusai.io/wp-content/uploads/2025/05/JANUS-WHITE.png"
+        "logo": "/logo_janusai.png"
       },
       "position": "Senior Frontend Developer",
       "location": {
@@ -267,7 +267,7 @@
       "organization": {
         "name": "BlueBox",
         "url": "https://www.blueboxonline.com/",
-        "logo": "/logo_bluebox.jpeg"
+        "logo": "/logo_bluebox.png"
       },
       "location": {
         "city": "Durban",
