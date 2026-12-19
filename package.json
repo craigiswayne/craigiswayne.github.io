@@ -7,7 +7,9 @@
     "cy:open": "cypress open",
     "cy:run": "cypress run",
     "extract:figma": "node extract-figma-files.js",
-    "dev": "vite"
+    "dev": "vite",
+    "resume:compile-template": "node resume-generator/compile-template.js",
+    "resume:generate": "node resume-generator/create_pdf_from_html.js"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.3",
